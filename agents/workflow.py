@@ -41,7 +41,7 @@ def run_research(symbol: str, market_summary: str, news_items: list[dict], marke
         try:
             from langgraph.graph import StateGraph, END
             from typing import TypedDict, Any
-            from langchain_openai import ChatOpenAI
+            from langchain_google_genai import ChatGoogleGenerativeAI
             from langchain_core.messages import HumanMessage, SystemMessage
 
             class ResearchState(TypedDict, total=False):
